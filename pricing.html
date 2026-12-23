@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DataWizual Security — Pricing & Order</title>
-    <meta name="description" content="Request a one‑time security audit or a self‑hosted license for Auditor Core / Sentinel Core. Bank wire, crypto, or invoice.">
+    <meta name="description" content="Request a one-time security audit of your code, secrets, dependencies, IaC and CI/CD. Fixed quote from $490. Bank wire, crypto, or invoice.">
 
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -139,38 +139,24 @@
 
 <nav class="navbar">
     <div class="container">
-        <div class="logo">
-            <i class="fas fa-shield-alt"></i> DataWizual Security
-        </div>
-        <button class="hamburger" aria-label="Toggle menu">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>        
+        <div class="logo"><i class="fas fa-shield-alt"></i> DataWizual Security</div>
+        <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
         <div class="nav-links">
             <a href="index.html">Home</a>
-            <div class="dropdown">
-                <a href="#" class="dropdown-trigger">Products <i class="fas fa-chevron-down"></i></a>
-                <div class="dropdown-content">
-                    <a href="auditor-core.html"><i class="fas fa-search"></i> Auditor Core</a>
-                    <a href="sentinel.html"><i class="fas fa-shield-alt"></i> Sentinel</a>
-                    <a href="compare.html"><i class="fas fa-layer-group"></i> Compare Engines</a>
-                </div>
-            </div>
-            <a href="audit.html">Audit Service</a>
+            <a href="audit.html" style="color:#f59e0b;font-weight:700;border:1px solid rgba(245,158,11,0.35);border-radius:8px;padding:5px 14px;"><i class="fas fa-search" style="font-size:0.75rem;"></i> Audit Service</a>
+            <a href="public-audits.html">Public Audits</a>
             <div class="dropdown">
                 <a href="#" class="dropdown-trigger">Resources <i class="fas fa-chevron-down"></i></a>
                 <div class="dropdown-content">
                     <a href="methodology.html">Methodology</a>
-                    <a href="sample-report.html">Demo Report</a>
+                    <a href="sample-report.html">Sample Report</a>
                     <a href="security-policy.html">Security Policy</a>
                     <a href="blog.html">Blog</a>
                 </div>
             </div>
-            <a href="pricing.html" class="nav-btn active">Pricing</a>
-            <a href="get.html" class="nav-btn">Get Access</a>
+            <a href="pricing.html" class="nav-btn">Pricing</a>
             <a href="terms.html" class="nav-btn">Terms</a>
-            <a href="public-audits.html" class="nav-btn">Public Audits</a>
+            <a href="get.html" class="nav-btn">Contact</a>
         </div>
     </div>
 </nav>
@@ -185,7 +171,7 @@
             </div>
             <h1 class="hero-title" style="font-size: 2.8rem;">Clear Pricing. No Calls. <br><span class="text-gradient">Just Results.</span></h1>
             <p class="hero-subtitle" style="font-size: 1.2rem; max-width: 720px; margin: 0 auto;">
-                Choose a one‑time audit or a self‑hosted annual license. All payments handled via invoice – bank wire, crypto, or partner platforms.
+                One-time security audits, priced by scope and confirmed before work starts. Payment by invoice: bank wire, crypto, or partner platform.
             </p>
         </div>
     </div>
@@ -200,7 +186,7 @@
             <div class="pricing-card">
                 <div class="pricing-badge"><i class="fas fa-microscope"></i> One‑time Audit</div>
                 <div class="price-request">Request Quote <small>– from $490</small></div>
-                <p style="color: var(--gray); margin: 20px 0;">We scan your private or public repository. You receive a full PDF+HTML+JSON report within 48 hours, including Chain Analysis and compliance mapping.</p>
+                <p style="color: var(--gray); margin: 20px 0;">We audit your private or public repository, review the findings by hand, and send a PDF + HTML + JSON report. Typical delivery is within 48 hours of receiving repository access; large or multi-repository scopes are agreed in advance.</p>
                 <ul class="protect-list" style="margin: 25px 0;">
                     <li><i class="fas fa-check"></i> Full SAST + secrets + IaC + CI/CD analysis</li>
                     <li><i class="fas fa-link"></i> Attack chain detection (LOW+LOW → CRITICAL)</li>
@@ -209,31 +195,27 @@
                     <li><i class="fas fa-file-pdf"></i> PDF evidence appendix with code context</li>
                 </ul>
                 <div class="guarantee-badge" style="margin-top: 20px;">
-                    <i class="fas fa-medal" style="color: #4ade80;"></i> <strong>Risk-free guarantee:</strong> If we don't find at least one attack chain that Semgrep/Bandit/Gitleaks missed, you pay nothing.
+                    <i class="fas fa-medal" style="color: #4ade80;"></i> <strong>Risk-free guarantee:</strong> If the audit finds nothing beyond what a default run of Semgrep, Bandit and Gitleaks already shows, you pay nothing.
                 </div>
                 <div style="margin-top: 30px; text-align: center;">
                     <a href="#order-form" class="btn btn-primary" style="width: 100%;">Request This Audit →</a>
                 </div>
             </div>
 
-            <!-- License (Self‑hosted) -->
+            <!-- What affects the quote -->
             <div class="pricing-card">
-                <div class="pricing-badge"><i class="fas fa-lock"></i> Self‑hosted License</div>
-                <div class="price-request">From $490 / month <small>or $4,900 / year</small></div>
-                <p style="color: var(--gray); margin: 20px 0;">Run Auditor Core or Sentinel Core on your own infrastructure. Hardware‑bound key, no phone‑home, no counters – only a legal agreement and mutual trust.</p>
+                <div class="pricing-badge"><i class="fas fa-calculator"></i> What sets the price</div>
+                <div class="price-request">From $490 <small>– fixed quote before we start</small></div>
+                <p style="color: var(--gray); margin: 20px 0;">Send us the repository link and a few lines about the project. We reply within 24 hours with a fixed price and scope. No hourly billing, no surprises.</p>
                 <ul class="protect-list" style="margin: 25px 0;">
-                    <li><i class="fas fa-infinity"></i> Unlimited scans on your machine</li>
-                    <li><i class="fas fa-brain"></i> AI advisory (Gemini + Groq fallback + local LLM)</li>
-                    <li><i class="fas fa-shield-alt"></i> CI/CD gate integration (Sentinel)</li>
-                    <li><i class="fas fa-key"></i> Hardware‑bound, non‑transferable</li>
-                    <li><i class="fas fa-envelope"></i> Email support included</li>
+                    <li><i class="fas fa-code"></i> Size and number of repositories</li>
+                    <li><i class="fas fa-layer-group"></i> Surfaces included: code, secrets and git history, dependencies, IaC, CI/CD pipelines</li>
+                    <li><i class="fas fa-user-check"></i> Depth of manual review of critical paths</li>
+                    <li><i class="fas fa-redo"></i> Re-check after you fix the findings</li>
+                    <li><i class="fas fa-file-signature"></i> NDA before any code is shared (included)</li>
                 </ul>
-                <div class="hardware-lock" style="margin: 20px 0;">
-                    <i class="fas fa-lock"></i>
-                    <span>License key never expires technically – you comply with subscription terms in good faith.</span>
-                </div>
                 <div style="margin-top: 30px; text-align: center;">
-                    <a href="#order-form" class="btn btn-primary" style="width: 100%; background: rgba(74,222,128,0.15); color: #4ade80; border-color: rgba(74,222,128,0.4);">Request License →</a>
+                    <a href="#order-form" class="btn btn-primary" style="width: 100%; background: rgba(74,222,128,0.15); color: #4ade80; border-color: rgba(74,222,128,0.4);">Get a Fixed Quote →</a>
                 </div>
             </div>
         </div>
@@ -244,7 +226,7 @@
                 <span class="payment-method"><i class="fas fa-university"></i> Bank wire (SWIFT)</span>
                 <span class="payment-method"><i class="fab fa-bitcoin"></i> Cryptocurrency (USDT / USDC)</span>
                 <span class="payment-method"><i class="fas fa-handshake"></i> Pioneer (via partner – upon request)</span>
-                <span class="payment-method"><i class="fas fa-file-invoice"></i> Invoice (NET 15 for annual licenses)</span>
+                <span class="payment-method"><i class="fas fa-file-invoice"></i> Invoice (NET 15)</span>
             </div>
             <p style="color: #777; font-size: 0.85rem;"><i class="fas fa-globe"></i> We accept USD/EUR via SWIFT to Uzbekistan. All fees clearly stated on invoice. No hidden charges.</p>
         </div>
@@ -280,9 +262,6 @@
                     <select id="service" name="service" required>
                         <option value="">-- Select --</option>
                         <option value="one-time-audit">One‑time Audit ($490+ quote)</option>
-                        <option value="monthly-license">Monthly License ($490/month)</option>
-                        <option value="yearly-license">Yearly License ($4,900/year)</option>
-                        <option value="both">Both (audit first, then license)</option>
                         <option value="free-preview">Free preview (public repo only)</option>
                     </select>
                 </div>
@@ -309,7 +288,7 @@
         <!-- FAQ / Trust hints -->
         <div class="guarantee-badge" style="background: rgba(52,152,219,0.05); margin-top: 40px; text-align: center;">
             <i class="fas fa-headset" style="font-size: 1.5rem; color: var(--primary);"></i>
-            <p style="margin: 10px 0 0 0;"><strong>No calls. No tracking. No phone‑home counters.</strong><br>We believe in transparent B2B relationships. Your license works on the honor system + binding legal agreement.</p>
+            <p style="margin: 10px 0 0 0;"><strong>No calls required. No tracking.</strong><br>Everything is handled by email: scope, NDA, invoice, report.</p>
         </div>
     </div>
 </section>
@@ -317,35 +296,32 @@
 <!-- Footer (same as index) -->
 <footer class="footer">
     <div class="container">
-        <div class="footer-grid" style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 40px; padding-bottom: 60px;">
-            <div style="flex: 1; min-width: 250px;">
-                <h4 style="margin-bottom: 20px;">DataWizual Security</h4>
-                <p style="color: var(--gray);">Developing territories of confidence through rigorous engineering.</p>
-                <p style="margin-top: 20px; color: var(--primary); font-weight: bold;">
-                    <i class="fas fa-envelope"></i> eldorzufarov66@gmail.com
-                </p>
+        <div class="footer-grid" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:40px; padding-bottom:60px;">
+            <div style="flex:1; min-width:250px;">
+                <h4 style="margin-bottom:20px;">DataWizual Security</h4>
+                <p style="color:var(--gray);">Independent code and pipeline security audits. Human-reviewed, NDA-bound.</p>
+                <p style="margin-top:20px; color:#4ade80; font-weight:bold;"><i class="fas fa-envelope"></i> <a href="mailto:eldorzufarov66@gmail.com">eldorzufarov66@gmail.com</a></p>
             </div>
             <div>
-                <h4 style="margin-bottom: 20px;">Our Ecosystem</h4>
-                <div style="display: flex; flex-direction: column; gap: 10px;">
-                    <a href="auditor-core.html" style="color: var(--gray); text-decoration: none;"><i class="fas fa-search"></i> Auditor Core v2.2.1</a>
-                    <a href="sentinel.html" style="color: var(--gray); text-decoration: none;"><i class="fas fa-shield-alt"></i> Sentinel Core v2.2.1</a>
-                    <a href="compare.html" style="color: var(--gray); text-decoration: none;"><i class="fas fa-layer-group"></i> Compare</a>
+                <h4 style="margin-bottom:20px;">Service</h4>
+                <div style="display:flex; flex-direction:column; gap:10px;">
+                    <a href="audit.html" style="color:var(--gray); text-decoration:none;">Audit Service</a>
+                    <a href="pricing.html" style="color:var(--gray); text-decoration:none;">Pricing &amp; Request</a>
+                    <a href="public-audits.html" style="color:var(--gray); text-decoration:none;">Public Audits</a>
+                    <a href="sample-report.html" style="color:var(--gray); text-decoration:none;">Sample Report</a>
                 </div>
             </div>
             <div>
-                <h4 style="margin-bottom: 20px;">Resources</h4>
-                <div style="display: flex; flex-direction: column; gap: 10px;">
-                    <a href="methodology.html" style="color: var(--gray); text-decoration: none;">Methodology</a>
-                    <a href="sample-report.html" style="color: var(--gray); text-decoration: none;">Demo Report</a>
-                    <a href="security-policy.html" style="color: var(--gray); text-decoration: none;">Security Policy</a>
-                    <a href="blog.html" style="color: var(--gray); text-decoration: none;">Blog</a>
+                <h4 style="margin-bottom:20px;">Resources</h4>
+                <div style="display:flex; flex-direction:column; gap:10px;">
+                    <a href="methodology.html" style="color:var(--gray); text-decoration:none;">Methodology</a>
+                    <a href="security-policy.html" style="color:var(--gray); text-decoration:none;">Security Policy</a>
+                    <a href="terms.html" style="color:var(--gray); text-decoration:none;">Terms</a>
+                    <a href="blog.html" style="color:var(--gray); text-decoration:none;">Blog</a>
                 </div>
             </div>
         </div>
-        <div style="text-align: center; color: #444; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 30px;">
-            &copy; 2026 DataWizual Security
-        </div>
+        <div style="text-align:center; color:#444; border-top:1px solid rgba(255,255,255,0.05); padding-top:30px;">&copy; 2026 DataWizual Security</div>
     </div>
 </footer>
 

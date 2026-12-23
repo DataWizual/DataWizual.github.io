@@ -9,27 +9,6 @@
   </url>
 
   <url>
-    <loc>https://datawizual.github.io/auditor-core.html</loc>
-    <lastmod>2026-01-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://datawizual.github.io/sentinel.html</loc>
-    <lastmod>2026-01-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://datawizual.github.io/compare.html</loc>
-    <lastmod>2026-01-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
     <loc>https://datawizual.github.io/audit.html</loc>
     <lastmod>2026-01-08</lastmod>
     <changefreq>monthly</changefreq>

@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Professional Security Audit Service | DataWizual Security</title>
-    <meta name="description" content="Discrete, NDA-bound security audit for CI/CD pipelines and infrastructure. Powered by Auditor Core v2.2.1 — 11 detectors, Chain Analysis, AI advisory, local LLM option, human validation, remediation roadmap.">
+    <meta name="description" content="Independent NDA-bound security audit of your repository: code, secrets, git history, dependencies, IaC and CI/CD. Human-reviewed PDF, HTML and JSON report with fixes. From $490.">
 
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -104,37 +104,23 @@
 <nav class="navbar">
     <div class="container">
         <div class="logo"><i class="fas fa-shield-alt"></i> DataWizual Security</div>
-        <button class="hamburger" aria-label="Toggle menu">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
+        <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
         <div class="nav-links">
             <a href="index.html">Home</a>
-            <div class="dropdown">
-                <a href="#" class="dropdown-trigger">Products <i class="fas fa-chevron-down"></i></a>
-                <div class="dropdown-content">
-                    <a href="auditor-core.html"><i class="fas fa-search"></i> Auditor Core</a>
-                    <a href="sentinel.html"><i class="fas fa-shield-alt"></i> Sentinel</a>
-                    <a href="compare.html"><i class="fas fa-layer-group"></i> Compare Engines</a>
-                </div>
-            </div>
-            <a href="audit.html" class="active" style="color:#f59e0b;font-weight:700;border:1px solid rgba(245,158,11,0.35);
-               border-radius:8px;padding:5px 14px;">
-                <i class="fas fa-search" style="font-size:0.75rem;"></i> Audit Service
-            </a>
+            <a href="audit.html" style="color:#f59e0b;font-weight:700;border:1px solid rgba(245,158,11,0.35);border-radius:8px;padding:5px 14px;"><i class="fas fa-search" style="font-size:0.75rem;"></i> Audit Service</a>
+            <a href="public-audits.html">Public Audits</a>
             <div class="dropdown">
                 <a href="#" class="dropdown-trigger">Resources <i class="fas fa-chevron-down"></i></a>
                 <div class="dropdown-content">
                     <a href="methodology.html">Methodology</a>
-                    <a href="sample-report.html">Demo Report</a>
+                    <a href="sample-report.html">Sample Report</a>
                     <a href="security-policy.html">Security Policy</a>
+                    <a href="blog.html">Blog</a>
                 </div>
             </div>
             <a href="pricing.html" class="nav-btn">Pricing</a>
-            <a href="get.html" class="nav-btn">Get Access</a>
             <a href="terms.html" class="nav-btn">Terms</a>
-            <a href="public-audits.html" class="nav-btn">Public Audits</a>
+            <a href="get.html" class="nav-btn">Contact</a>
         </div>
     </div>
 </nav>
@@ -151,8 +137,8 @@
         </h1>
         <p class="hero-subtitle" style="max-width:800px; margin:0 auto 36px; font-size:1.15rem;">
             Identifying the noise so you can enjoy the silence.
-            Full-spectrum audit powered by <strong>Auditor Core v2.2.1</strong> —
-            11 detectors, <strong>Chain Analysis</strong> (attack path detection), AI false-positive filter (Gemini + Groq + optional local LLM),
+            Full-spectrum audit powered by <strong>Auditor Core</strong> —
+            multiple detectors, <strong>Chain Analysis</strong> (attack path detection), AI false-positive filter (Gemini + Groq + optional local LLM),
             human validation, and a PDF Executive Summary with <strong>Attack Path Appendix</strong> and SOC 2 / CIS / ISO 27001 compliance mapping delivered to your inbox.
         </p>
         <div class="hero-buttons" style="justify-content:center; gap:16px;">
@@ -187,7 +173,7 @@
                     Full SAST scan via Bandit (Python) and Semgrep (multi-language) — SQL injection, XSS, command injection, insecure crypto, and more.
                 </p>
                 <ul class="check-list">
-                    <li><i class="fas fa-check" style="color:var(--primary);"></i> 50+ vulnerability patterns across Python, JS, Go, Java</li>
+                    <li><i class="fas fa-check" style="color:var(--primary);"></i> Bandit rules for Python, Semgrep rules for JS, Go, Java and more</li>
                     <li><i class="fas fa-check" style="color:var(--primary);"></i> CWE mapping for every finding</li>
                     <li><i class="fas fa-check" style="color:var(--primary);"></i> AI verification of critical findings</li>
                 </ul>
@@ -203,7 +189,7 @@
                 </p>
                 <ul class="check-list">
                     <li><i class="fas fa-check" style="color:#f87171;"></i> Gitleaks — entire commit history</li>
-                    <li><i class="fas fa-check" style="color:#f87171;"></i> Secret Detector — 30+ patterns, all file types</li>
+                    <li><i class="fas fa-check" style="color:#f87171;"></i> Secret Detector — pattern-based, all file types</li>
                     <li><i class="fas fa-check" style="color:#f87171;"></i> Hardcoded credential map with file:line references</li>
                 </ul>
             </div>
@@ -370,7 +356,7 @@
                 <div>
                     <h4 style="color:white; margin-bottom:6px;">Full Scan + Chain Analysis + AI Advisory</h4>
                     <p style="color:var(--gray); font-size:0.9rem; line-height:1.6; margin:0;">
-                        Auditor Core v2.2.1 runs all 11 detectors. <strong>Chain Analysis</strong> correlates findings into attack paths. Critical findings are verified by Gemini 2.5 / Groq (or local LLM) to eliminate false positives. Context Intelligence excludes test/docs directories from SPI. Gate Override caps grade at C when CRITICAL findings exist in production.
+                        Auditor Core runs all multiple detectors. <strong>Chain Analysis</strong> correlates findings into attack paths. Critical findings are verified by Gemini 2.5 / Groq (or local LLM) to eliminate false positives. Context Intelligence excludes test/docs directories from SPI. Gate Override caps grade at C when CRITICAL findings exist in production.
                     </p>
                 </div>
             </div>
@@ -433,9 +419,8 @@
                 <h4 style="color:white; margin-bottom:10px;">Confidentiality Guarantee</h4>
                 <p style="color:var(--gray); font-size:0.92rem; line-height:1.7; margin:0;">
                     Every engagement is governed by a strict NDA before any code is reviewed.
-                    All analysis runs offline — your source code is never uploaded, transmitted, or stored on any external server.
-                    AI API calls contain only anonymised findings — never raw source. <strong>Local LLM mode</strong> available for air‑gapped environments.
-                    Findings are delivered exclusively to the authorised contact.
+                    All analysis runs on our own machine; we never upload your repository anywhere. External AI providers (Gemini, Groq) are used only with your written approval. When they are used, a finding's file path and a short code excerpt (with secrets masked) are sent for verification. Without approval, AI analysis is skipped or run on a local model on our own machine, and nothing leaves it.
+                    Findings are delivered exclusively to the authorised contact. Your copy of the code is deleted after delivery, or at the date we agree in the NDA.
                 </p>
             </div>
         </div>
@@ -443,6 +428,27 @@
 </section>
 
 <!-- ══════════════════════════════════════ CTA -->
+<section style="padding:80px 0; background:rgba(15,23,42,0.75);">
+  <div class="container" style="max-width:900px;">
+    <h2 style="text-align:center;margin-bottom:12px;font-size:2.2rem;">Audit of AI-generated code</h2>
+    <p style="text-align:center;color:var(--gray);margin-bottom:30px;">If your project was written with Copilot, Cursor, ChatGPT, Claude or similar tools, tell us. We add a focused pass for the mistakes these tools repeat: hardcoded secrets, unvalidated input, endpoints without authentication, insecure defaults, and dependencies that are outdated, vulnerable or do not exist.</p>
+    <h2 style="text-align:center;margin:50px 0 24px;font-size:2.2rem;">Limits and exclusions</h2>
+    <ul style="color:var(--gray);line-height:2;padding-left:22px;">
+      <li>Static review of code and configuration only. No attacks on live systems unless separately agreed in writing.</li>
+      <li>Not a penetration test, a certification or a legal opinion. No audit proves the absence of vulnerabilities.</li>
+      <li>SOC 2, CIS and ISO 27001 mappings are for orientation, not an attestation of compliance.</li>
+      <li>Fixing the findings is up to you; we describe the fix and can re-check on request.</li>
+    </ul>
+    <h2 style="text-align:center;margin:50px 0 24px;font-size:2.2rem;">Frequently asked</h2>
+    <div style="display:flex;flex-direction:column;gap:14px;color:var(--gray);line-height:1.7;">
+      <details><summary style="color:#fff;cursor:pointer;">What do you need from me?</summary><p>A read-only repository link or an encrypted archive, a short description of the project, and the surfaces you want covered.</p></details>
+      <details><summary style="color:#fff;cursor:pointer;">How long does it take?</summary><p>Typically 48 hours after we receive access. Large or multi-repository scopes are agreed in advance.</p></details>
+      <details><summary style="color:#fff;cursor:pointer;">Will my code be sent to an AI service?</summary><p>Only with your written approval. Without it, AI analysis is skipped or run on a local model on our machine.</p></details>
+      <details><summary style="color:#fff;cursor:pointer;">What if you find nothing?</summary><p>If the audit finds nothing beyond a default run of Semgrep, Bandit and Gitleaks, you pay nothing.</p></details>
+      <details><summary style="color:#fff;cursor:pointer;">Can you re-check after we fix the issues?</summary><p>Yes. Include a re-check when you request the quote.</p></details>
+    </div>
+  </div>
+</section>
 <section style="padding:100px 0; background:linear-gradient(135deg,#0f172a 0%,#1a1c20 100%); text-align:center; position:relative; overflow:hidden;">
     <div class="scan-line"></div>
     <div class="container" style="position:relative; z-index:2;">
@@ -454,7 +460,7 @@
             We'll agree on terms, sign NDA, and begin.
         </p>
         <div class="hero-buttons" style="justify-content:center; gap:16px;">
-            <a href="/cdn-cgi/l/email-protection#37525b5358434f405356455841010157707a767e7b3974787a" class="btn btn-primary btn-glow" style="padding:15px 30px; font-size:1.05rem;">
+            <a href="mailto:eldorzufarov66@gmail.com" class="btn btn-primary btn-glow" style="padding:15px 30px; font-size:1.05rem;">
                 <i class="fas fa-envelope"></i> Request an Audit
             </a>
             <a href="methodology.html" class="btn btn-secondary" style="padding:15px 30px; font-size:1.05rem;">
@@ -462,7 +468,7 @@
             </a>
         </div>
         <p style="margin-top:24px; color:#555; font-size:0.82rem;">
-            NDA-bound · Offline analysis · Powered by Auditor Core v2.2.1 · Chain Analysis · PDF + HTML + JSON · SOC 2 / CIS / ISO 27001 mapping
+            NDA-bound · Offline analysis · Powered by Auditor Core · Chain Analysis · PDF + HTML + JSON · SOC 2 / CIS / ISO 27001 mapping
         </p>
     </div>
 </section>
@@ -473,31 +479,29 @@
         <div class="footer-grid" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:40px; padding-bottom:60px;">
             <div style="flex:1; min-width:250px;">
                 <h4 style="margin-bottom:20px;">DataWizual Security</h4>
-                <p style="color:var(--gray);">Developing territories of confidence through rigorous engineering.</p>
-                <p style="margin-top:20px; color:#4ade80; font-weight:bold;">
-                    <i class="fas fa-envelope"></i> <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="284d444c475a525d4e495a475e1e1e684f45494144064b4745">[email&#160;protected]</a>
-                </p>
+                <p style="color:var(--gray);">Independent code and pipeline security audits. Human-reviewed, NDA-bound.</p>
+                <p style="margin-top:20px; color:#4ade80; font-weight:bold;"><i class="fas fa-envelope"></i> <a href="mailto:eldorzufarov66@gmail.com">eldorzufarov66@gmail.com</a></p>
             </div>
             <div>
-                <h4 style="margin-bottom:20px;">Our Ecosystem</h4>
+                <h4 style="margin-bottom:20px;">Service</h4>
                 <div style="display:flex; flex-direction:column; gap:10px;">
-                    <a href="auditor-core.html" style="color:var(--gray); text-decoration:none;"><i class="fas fa-search"></i> Auditor Core v2.2.1</a>
-                    <a href="sentinel.html"     style="color:var(--gray); text-decoration:none;"><i class="fas fa-shield-alt"></i> Sentinel Core v2.2.1</a>
-                    <a href="compare.html"      style="color:var(--gray); text-decoration:none;"><i class="fas fa-layer-group"></i> Compare</a>
+                    <a href="audit.html" style="color:var(--gray); text-decoration:none;">Audit Service</a>
+                    <a href="pricing.html" style="color:var(--gray); text-decoration:none;">Pricing &amp; Request</a>
+                    <a href="public-audits.html" style="color:var(--gray); text-decoration:none;">Public Audits</a>
+                    <a href="sample-report.html" style="color:var(--gray); text-decoration:none;">Sample Report</a>
                 </div>
             </div>
             <div>
                 <h4 style="margin-bottom:20px;">Resources</h4>
                 <div style="display:flex; flex-direction:column; gap:10px;">
-                    <a href="methodology.html"     style="color:var(--gray); text-decoration:none;">Methodology</a>
-                    <a href="sample-report.html"   style="color:var(--gray); text-decoration:none;">Demo Report</a>
+                    <a href="methodology.html" style="color:var(--gray); text-decoration:none;">Methodology</a>
                     <a href="security-policy.html" style="color:var(--gray); text-decoration:none;">Security Policy</a>
+                    <a href="terms.html" style="color:var(--gray); text-decoration:none;">Terms</a>
+                    <a href="blog.html" style="color:var(--gray); text-decoration:none;">Blog</a>
                 </div>
             </div>
         </div>
-        <div style="text-align:center; color:#444; border-top:1px solid rgba(255,255,255,0.05); padding-top:30px;">
-            &copy; 2026 DataWizual Security Labs. Built with surgical precision.
-        </div>
+        <div style="text-align:center; color:#444; border-top:1px solid rgba(255,255,255,0.05); padding-top:30px;">&copy; 2026 DataWizual Security</div>
     </div>
 </footer>
 <script src="js/script.js"></script>
