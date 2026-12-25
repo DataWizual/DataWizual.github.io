@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Security & Disclosure Policy | DataWizual Security</title>
-    <meta name="description" content="Vulnerability Disclosure Policy, Safe Harbor principles, product privacy commitments, and coordinated disclosure guidelines for DataWizual Security — Auditor Core v2.2.1, Sentinel Core v2.2.1.">
+    <meta name="description" content="Vulnerability Disclosure Policy, Safe Harbor principles, audit service privacy commitments, and coordinated disclosure guidelines for DataWizual Security.">
 
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -99,15 +99,15 @@
     <div class="scan-line"></div>
     <div class="container" style="position:relative; z-index:2; max-width:860px;">
         <div style="display:inline-flex; align-items:center; gap:8px; background:rgba(52,152,219,0.1); border:1px solid rgba(52,152,219,0.3); border-radius:20px; padding:6px 16px; margin-bottom:22px; color:var(--primary); font-size:0.85rem; font-weight:700;">
-            <i class="fas fa-file-shield"></i> Version 1.4 · Effective March 1, 2026
+            <i class="fas fa-file-shield"></i> Version 2.0 · Effective December 23, 2026
         </div>
         <h1 class="hero-title" style="font-size:2.8rem; margin-bottom:16px;">
             Security &amp; <span class="text-gradient">Disclosure Policy</span>
         </h1>
         <p style="color:var(--gray); font-size:1.05rem; line-height:1.8; max-width:720px;">
             This document covers our vulnerability disclosure policy, Safe Harbor principles,
-            product privacy commitments, and research ethics guidelines.
-            It applies to DataWizual Security and all products — <strong>Auditor Core v2.2.1</strong> and <strong>Sentinel Core v2.2.1</strong>.
+            audit service privacy commitments, and research ethics guidelines.
+            It applies to DataWizual Security and its audit service.
         </p>
     </div>
 </header>
@@ -144,7 +144,6 @@
                     <li><i class="fas fa-times" style="color:#f87171;"></i> Social engineering or phishing of any party</li>
                     <li><i class="fas fa-times" style="color:#f87171;"></i> Denial-of-Service testing</li>
                     <li><i class="fas fa-times" style="color:#f87171;"></i> Access to production data or credentials</li>
-                    <li><i class="fas fa-times" style="color:#f87171;"></i> Attempting to bypass hardware‑bound licensing mechanisms</li>
                 </ul>
             </div>
 
@@ -236,20 +235,13 @@
 
     <hr class="divider">
 
-    <!-- PRODUCT PRIVACY (updated for v2.2.1) -->
+    <!-- AUDIT SERVICE PRIVACY -->
     <div class="policy-section">
         <h2 style="color:white; font-size:1.8rem; margin-bottom:24px;">
-            <i class="fas fa-lock" style="color:#c084fc;"></i> Product Privacy Commitments
+            <i class="fas fa-lock" style="color:#c084fc;"></i> Audit Service Privacy Commitments
         </h2>
         <p class="policy-p">
-            These commitments apply to all DataWizual products — <strong>Auditor Core v2.2.1</strong> and <strong>Sentinel Core v2.2.1</strong>.
-        </p>
-
-        <h3 class="policy-h3 purple">Zero Telemetry</h3>
-        <p class="policy-p">
-            Neither product collects, transmits, or stores usage data of any kind.
-            There are no analytics, no crash reporters, no license phone-home checks after initial activation.
-            The engines operate in full silence.
+            These commitments apply to every audit we perform.
         </p>
 
         <h3 class="policy-h3 purple">Where Your Code Is Processed</h3>
@@ -257,27 +249,11 @@
             External AI providers (Gemini, Groq) are used only with your written approval. When they are used, a finding's file path and a short code excerpt (with secrets masked) are sent for verification. Without approval, AI analysis is skipped or run on a local model on our own machine, and nothing leaves it. Your repository as a whole is never uploaded. <strong>Chain analysis</strong> is performed locally. All full-text analysis runs locally.
             For air‑gapped environments, <strong>local LLM mode</strong> eliminates all outbound network calls.
         </p>
+        <h3 class="policy-h3 purple">Retention and Delivery</h3>
+        <p class="policy-p">Your repository copy is deleted after delivery of the report, or at the date agreed in the NDA. Reports are delivered only to the authorised contact, by encrypted or secure email.</p>
 
-        <h3 class="policy-h3 purple">No Self-Update or Remote Rule Fetching</h3>
-        <p class="policy-p">
-            The detection logic is compiled into Cython binaries at build time.
-            The engines never download rule updates, fetch remote signatures, or modify themselves at runtime.
-            What you receive is what runs — permanently.
-        </p>
 
-        <h3 class="policy-h3 purple">Hardware-Bound Licensing — No Central Server</h3>
-        <p class="policy-p">
-            License validation is a local cryptographic operation against your Machine ID.
-            There is no license server, no activation call, and no revocation mechanism that requires internet access.
-        </p>
-
-        <h3 class="policy-h3 teal">Context Intelligence & Gate Override</h3>
-        <p class="policy-p">
-            <strong>Context Intelligence</strong> automatically excludes findings in <code>test/</code>, <code>docs/</code>, and <code>examples/</code> from SPI calculation.
-            <strong>Gate Override</strong> caps the effective grade at C when CRITICAL findings exist in production code — eliminating false confidence.
-            These are purely local, deterministic calculations with no data leakage.
-        </p>
-    </div>
+        </div>
 
     <hr class="divider">
 
@@ -303,24 +279,6 @@
             Safe Harbor does not apply to research conducted outside the defined scope, research that causes harm,
             or disclosure that violates the confidentiality agreement.
         </p>
-    </div>
-
-    <hr class="divider">
-
-    <!-- LICENSE TERMS SUMMARY (updated version) -->
-    <div class="policy-section">
-        <h2 style="color:white; font-size:1.8rem; margin-bottom:24px;">
-            <i class="fas fa-file-contract" style="color:#2dd4bf;"></i> License Terms Summary
-        </h2>
-        <p class="policy-p">Full terms are provided with each product delivery. Key points:</p>
-        <ul class="policy-ul">
-            <li><i class="fas fa-check" style="color:#2dd4bf;"></i> Each License Key is bound to a single Machine ID — non-transferable</li>
-            <li><i class="fas fa-check" style="color:#2dd4bf;"></i> Reverse engineering, decompiling, or extracting Cython binaries is prohibited</li>
-            <li><i class="fas fa-check" style="color:#2dd4bf;"></i> Redistribution of any product component without written permission is prohibited</li>
-            <li><i class="fas fa-check" style="color:#2dd4bf;"></i> License is granted for use within the authorized organization only</li>
-            <li><i class="fas fa-check" style="color:#2dd4bf;"></i> Source code remains the intellectual property of DataWizual Security</li>
-            <li><i class="fas fa-check" style="color:#2dd4bf;"></i> Chain Analysis and Gate Override are integral parts of the licensed software</li>
-        </ul>
     </div>
 
     <hr class="divider">
